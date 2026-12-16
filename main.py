@@ -13,13 +13,13 @@ Ingredients
 - Pinch chilli flakes (optional)
 
 Method
-1. Cook noodles in boiling water for 3 minutes. Save 2 tbsp of the cooking water, then drain.
+1. Cook noodles in boiling water for 3 minutes. Save 2 tbsp of the water, then drain.
 2. Melt butter in a pan over medium-low heat. Add garlic and cook 30 seconds until fragrant, not browned.
 3. Stir in soy sauce, brown sugar and the saved water until the sugar dissolves.
 4. Add noodles and toss for 1 minute until every strand looks glossy.
 5. Push noodles aside, pour egg into the centre and scramble for 1 minute until set, then mix through and serve at once.
 
-Pro tip: That saved cooking water is starchy, so it thickens the sauce and helps it cling to the noodles; without it the sauce stays thin and the noodles dry out.
+Pro tip: That saved water is starchy, so it thickens the sauce and helps it cling to the noodles. Measure it before draining, because once the noodles are gone it is too late.
 """
 
 os.makedirs("/output", exist_ok=True)
